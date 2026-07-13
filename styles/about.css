@@ -1,0 +1,73 @@
+body {
+  background-color: rgba(206, 255, 252, 0.905);
+  background-image: url(/img/portfolio-background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: aquamarine;
+  min-height: 35px;
+  max-height: 40px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  align-items: center;
+  padding-left: 15px;
+}
+
+.header .link-tags {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  list-style: none;
+  padding-right: 10px;
+}
+
+.main-body {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+}
+
+.about-me {
+  grid-column: 2;
+  border-bottom: 5px solid aquamarine;
+}
+
+.being-active {
+  grid-column: 2;
+  border-bottom: 5px solid aquamarine;
+}
+
+.being-active img {
+  border-image-width: 100px;
+  max-width: 100%;
+  height: auto;
+  border-image: auto;
+}
+
+.my-hobbies {
+  grid-column: 2;
+  border-bottom: 5px solid aquamarine;
+}
+
+.my-hobbies img {
+  border-image-width: 100px;
+  max-width: 100%;
+  height: auto;
+  border-image: auto;
+}
+
+.happily-married {
+  grid-column: 2;
+  border-bottom: 5px solid aquamarine;
+}
+
+.happily-married img {
+  border-image-width: 100px;
+  max-width: 100%;
+  height: auto;
+  border-image: auto;
+}

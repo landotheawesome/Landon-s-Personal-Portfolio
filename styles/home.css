@@ -1,0 +1,64 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(/img/portfolio-background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  background-color: aquamarine;
+  min-height: 35px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  align-items: center;
+  padding-left: 15px;
+}
+
+.header .link-tags {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  list-style: none;
+  padding-right: 10px;
+}
+
+.main {
+  display: grid;
+  grid-template: 30px 1fr 1fr / 3fr 1fr;
+  gap: 15px;
+  padding-left: 15px;
+}
+
+.intro-me {
+  grid-column-start: 1;
+  grid-row-start: 1;
+}
+
+.about-me {
+  grid-column-start: 1;
+  grid-row-start: 2;
+}
+
+.me-married {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: thick double aquamarine;
+}
+
+.inspiration {
+  grid-column-start: 1;
+  grid-row-start: 3;
+  background-color: rgba(210, 255, 253, 0.762);
+  border: solid 5px aquamarine;
+  border-radius: 3px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  /* border-color: black; */
+}

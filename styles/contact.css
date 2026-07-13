@@ -1,0 +1,70 @@
+body {
+  background-color: rgba(206, 255, 252, 0.905);
+  background-image: url(/img/portfolio-background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: aquamarine;
+  min-height: 35px;
+  max-height: 40px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  align-items: center;
+  padding-left: 15px;
+}
+
+.header .link-tags {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  list-style: none;
+  padding-right: 10px;
+}
+
+.main-body {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+}
+
+.intro {
+  grid-column: 2;
+}
+
+.main-body img {
+  display: block;
+  max-width: 100%;
+  width: 600px;
+  height: auto;
+  border: thick double aquamarine;
+}
+
+.contact-info {
+  grid-column: 2;
+}
+
+#name-input {
+  width: 600px;
+  background-color: rgba(206, 255, 245, 0.905);
+}
+
+#email-input {
+  width: 600px;
+  background-color: rgba(206, 255, 245, 0.905);
+}
+
+#message-input {
+  width: 600px;
+  background-color: rgba(206, 255, 245, 0.905);
+}
+
+.message button {
+  display: flex;
+  justify-content: center;
+  background-color: aquamarine;
+  width: 610px;
+}
